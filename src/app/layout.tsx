@@ -98,6 +98,11 @@ export default function RootLayout({
         {/* Google Tag Manager */}
         <script dangerouslySetInnerHTML={{ __html: GTM_SCRIPT }} />
         {/* End Google Tag Manager */}
+
+        {/* Vercel Web Analytics。管理画面で有効にするだけでは計測されず、
+            この計測スクリプトの読み込みが必要。Vercel 上でのみ出力する
+            （ローカルでは /_vercel/insights が存在せず 404 になるため）。 */}
+        {process.env.VERCEL && <script defer src="/_vercel/insights/script.js" />}
       </head>
       <body>
         {/* Google Tag Manager (noscript) */}
