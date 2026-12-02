@@ -16,7 +16,7 @@ type Fields = {
 const EMPTY: Fields = { purpose: "", name: "", email: "", birthday: "", tel: "", note: "", agree: false };
 
 /** ご希望（会社見学 / 応募）。ヘッダーと下部バーの2つの導線に対応する。 */
-const PURPOSES = ["まずは会社見学を希望", "応募を希望"] as const;
+const PURPOSES = ["まずは会社見学を希望", "面談を希望"] as const;
 
 const FIELDS = [
   { key: "name", label: "お名前", placeholder: "例）山田太郎", type: "text", auto: "name" },

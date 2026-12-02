@@ -118,7 +118,7 @@ function testRun() {
   var received = new Date();
   var row = [
     Utilities.formatDate(received, 'Asia/Tokyo', 'yyyy/MM/dd HH:mm:ss'),
-    '応募を希望',
+    '面談を希望',
     'テスト太郎',
     'test@example.com',
     '1995年6月1日',

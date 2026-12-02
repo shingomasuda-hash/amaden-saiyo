@@ -18,7 +18,7 @@ import { NextResponse } from "next/server";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const PURPOSES = ["まずは会社見学を希望", "応募を希望"];
+const PURPOSES = ["まずは会社見学を希望", "面談を希望"];
 
 type Payload = {
   purpose: string;
